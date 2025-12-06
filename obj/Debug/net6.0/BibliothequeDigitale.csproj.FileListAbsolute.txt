@@ -1,0 +1,14 @@
+C:\Users\DELL\Desktop\emsi\dotnet\bin\Debug\net6.0\BibliothequeDigitale.exe
+C:\Users\DELL\Desktop\emsi\dotnet\bin\Debug\net6.0\BibliothequeDigitale.deps.json
+C:\Users\DELL\Desktop\emsi\dotnet\bin\Debug\net6.0\BibliothequeDigitale.runtimeconfig.json
+C:\Users\DELL\Desktop\emsi\dotnet\bin\Debug\net6.0\BibliothequeDigitale.dll
+C:\Users\DELL\Desktop\emsi\dotnet\bin\Debug\net6.0\BibliothequeDigitale.pdb
+C:\Users\DELL\Desktop\emsi\dotnet\obj\Debug\net6.0\BibliothequeDigitale.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\Desktop\emsi\dotnet\obj\Debug\net6.0\BibliothequeDigitale.AssemblyInfoInputs.cache
+C:\Users\DELL\Desktop\emsi\dotnet\obj\Debug\net6.0\BibliothequeDigitale.AssemblyInfo.cs
+C:\Users\DELL\Desktop\emsi\dotnet\obj\Debug\net6.0\BibliothequeDigitale.csproj.CoreCompileInputs.cache
+C:\Users\DELL\Desktop\emsi\dotnet\obj\Debug\net6.0\BibliothequeDigitale.dll
+C:\Users\DELL\Desktop\emsi\dotnet\obj\Debug\net6.0\refint\BibliothequeDigitale.dll
+C:\Users\DELL\Desktop\emsi\dotnet\obj\Debug\net6.0\BibliothequeDigitale.pdb
+C:\Users\DELL\Desktop\emsi\dotnet\obj\Debug\net6.0\BibliothequeDigitale.genruntimeconfig.cache
+C:\Users\DELL\Desktop\emsi\dotnet\obj\Debug\net6.0\ref\BibliothequeDigitale.dll

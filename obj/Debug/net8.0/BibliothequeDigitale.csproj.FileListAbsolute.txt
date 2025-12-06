@@ -1,0 +1,14 @@
+/Users/macintoshsd/Desktop/dotnet/bin/Debug/net8.0/BibliothequeDigitale
+/Users/macintoshsd/Desktop/dotnet/bin/Debug/net8.0/BibliothequeDigitale.deps.json
+/Users/macintoshsd/Desktop/dotnet/bin/Debug/net8.0/BibliothequeDigitale.runtimeconfig.json
+/Users/macintoshsd/Desktop/dotnet/bin/Debug/net8.0/BibliothequeDigitale.dll
+/Users/macintoshsd/Desktop/dotnet/bin/Debug/net8.0/BibliothequeDigitale.pdb
+/Users/macintoshsd/Desktop/dotnet/obj/Debug/net8.0/BibliothequeDigitale.GeneratedMSBuildEditorConfig.editorconfig
+/Users/macintoshsd/Desktop/dotnet/obj/Debug/net8.0/BibliothequeDigitale.AssemblyInfoInputs.cache
+/Users/macintoshsd/Desktop/dotnet/obj/Debug/net8.0/BibliothequeDigitale.AssemblyInfo.cs
+/Users/macintoshsd/Desktop/dotnet/obj/Debug/net8.0/BibliothequeDigitale.csproj.CoreCompileInputs.cache
+/Users/macintoshsd/Desktop/dotnet/obj/Debug/net8.0/BibliothequeDigitale.dll
+/Users/macintoshsd/Desktop/dotnet/obj/Debug/net8.0/refint/BibliothequeDigitale.dll
+/Users/macintoshsd/Desktop/dotnet/obj/Debug/net8.0/BibliothequeDigitale.pdb
+/Users/macintoshsd/Desktop/dotnet/obj/Debug/net8.0/BibliothequeDigitale.genruntimeconfig.cache
+/Users/macintoshsd/Desktop/dotnet/obj/Debug/net8.0/ref/BibliothequeDigitale.dll
